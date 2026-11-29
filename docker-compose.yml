@@ -1,0 +1,16 @@
+# Optional: run MySQL 8 without installing it locally.  `docker compose up -d`
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: lokal_analytics_mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: root_pw
+      MYSQL_USER: analyst
+      MYSQL_PASSWORD: analyst_pw
+      MYSQL_DATABASE: lokal_analytics
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+volumes:
+  mysql_data:

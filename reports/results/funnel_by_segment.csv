@@ -1,0 +1,17 @@
+dimension,segment,sessions,open_to_list_pct,list_to_detail_pct,detail_to_click_pct,click_to_submit_pct,session_apply_rate_pct
+acquisition_source,referral,28403,92.4,60.7,31.6,55.1,9.77
+acquisition_source,whatsapp_share,43836,92.6,64.1,26.9,54.6,8.71
+acquisition_source,organic,39696,92.6,60.8,27.3,54.2,8.32
+acquisition_source,paid_ads,15477,92.8,55.3,23.4,55.4,6.65
+city_tier,tier2,37617,92.7,62.0,29.7,55.6,9.5
+city_tier,tier3,57032,92.5,62.1,28.3,54.0,8.78
+city_tier,tier4,32763,92.6,58.9,24.0,54.7,7.15
+device_tier,high,22604,92.5,66.8,33.3,54.6,11.21
+device_tier,mid,54274,92.7,63.9,30.0,54.4,9.66
+device_tier,low,50534,92.5,55.9,21.8,55.3,6.22
+language,te,20281,93.0,65.8,27.8,55.3,9.4
+language,hi,48287,93.0,61.4,27.8,54.2,8.62
+language,ta,15565,93.3,61.2,27.3,55.0,8.56
+language,kn,12647,93.0,61.4,27.2,53.4,8.29
+language,bn,15040,88.8,60.5,27.7,55.2,8.22
+language,mr,15592,93.2,55.4,27.7,55.6,7.95

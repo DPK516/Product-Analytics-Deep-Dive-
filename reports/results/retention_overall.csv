@@ -1,0 +1,5 @@
+metric,day_n,eligible_users,retained_users,retention_pct
+D1,1,12000,3962.0,33.02
+D7,7,12000,2334.0,19.45
+D14,14,12000,1491.0,12.43
+D30,30,12000,788.0,6.57

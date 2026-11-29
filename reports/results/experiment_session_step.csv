@@ -1,0 +1,3 @@
+variant,open_to_list_pct,list_to_detail_pct,detail_to_click_pct,click_to_submit_pct
+control,92.72,61.27,27.12,55.13
+treatment,92.76,61.3,28.14,63.24

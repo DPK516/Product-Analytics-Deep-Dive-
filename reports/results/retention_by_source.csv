@@ -1,0 +1,13 @@
+acquisition_source,metric,day_n,eligible_users,retention_pct
+referral,D1,1,1762,42.85
+whatsapp_share,D1,1,3060,42.03
+organic,D1,1,4181,31.52
+paid_ads,D1,1,2997,20.12
+referral,D7,7,1762,27.98
+whatsapp_share,D7,7,3060,27.12
+organic,D7,7,4181,17.94
+paid_ads,D7,7,2997,8.71
+referral,D30,30,1762,10.27
+whatsapp_share,D30,30,3060,9.18
+organic,D30,30,4181,6.0
+paid_ads,D30,30,2997,2.5

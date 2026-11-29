@@ -1,0 +1,6 @@
+step_order,step,sessions,pct_of_sessions,step_conversion_pct,step_dropoff_pct
+1,app_open,127412.0,100.0,,
+2,job_list_view,117951.0,92.57,92.57,7.43
+3,job_detail_view,72254.0,56.71,61.26,38.74
+4,apply_click,19977.0,15.68,27.65,72.35
+5,apply_submit,10924.0,8.57,54.68,45.32
